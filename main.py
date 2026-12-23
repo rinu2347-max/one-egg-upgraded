@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Validate and emit the one-line entry (stdlib only)."""
+"""Validate and emit the one-line breakfast entry (stdlib only).
+
+The entry upgrades one egg with a single addition (chili crisp); this
+script checks its format and writes verified copies for the bounty runner.
+"""
 import os
 import sys
 from pathlib import Path
