@@ -50,7 +50,7 @@ def main() -> int:
     entry = load_entry()
     written = write_best_effort(entry)
     print(entry)
-    print(f"({len(entry)} characters, limit under {LIMIT}; wrote {written} output copie(s))", file=sys.stderr)
+    print(f"({len(entry)} characters, limit under {LIMIT}; wrote {written} verified output copies)", file=sys.stderr)
     return 0 if written >= 1 else 1
 
 
